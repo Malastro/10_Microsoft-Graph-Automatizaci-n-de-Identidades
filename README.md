@@ -1,5 +1,11 @@
 # Lab10: Microsoft Graph & Automatización de Identidades
 
+## Resumen
+
+- **Problema:** Automatizar tareas con cuentas personales o secretos escritos en los scripts dificulta la trazabilidad y concede permisos de más.
+- **Solución prevista:** Diseño con dos identidades de aplicación separadas, una para auditar y otra para revocar sesiones, autenticadas con certificado.
+- **Resultado:** Todavía no hay. El laboratorio está **en desarrollo** y por ahora solo contiene el diseño.
+
 ## 1. Descripción del proyecto
 
 La que se avecina — Temporada 2, Episodio 20: «Un método ilícito».
